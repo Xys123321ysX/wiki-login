@@ -1,0 +1,11 @@
+/* Yuansheng Xin | S1580870 */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fa; color: #192d49; }
+main { max-width: 26rem; margin: 12vh auto; padding: 2rem; background: white; border-top: 4px solid #234d86; }
+h1 { margin: 0 0 1.5rem; font-size: 1.65rem; }
+form { display: grid; gap: .65rem; }
+label { font-weight: 600; }
+input, button { padding: .7rem; font: inherit; border-radius: .25rem; }
+input { margin-bottom: .5rem; border: 1px solid #8190a3; }
+button { background: #234d86; border: 0; color: white; cursor: pointer; }
+a { color: #234d86; }
